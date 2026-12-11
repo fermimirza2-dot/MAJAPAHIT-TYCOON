@@ -1,0 +1,235 @@
+{
+ "character": "ForestTuyul",
+ "kind": "humanoid",
+ "targetHeight": 1.3,
+ "restHeight": 5.6692,
+ "joints": [
+  {
+   "name": "Pelvis",
+   "parent": "",
+   "sprite": "Rig_ForestTuyul_Pelvis",
+   "localPosition": [
+    -0.1301,
+    2.787
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.0,
+   "order": 6
+  },
+  {
+   "name": "Torso",
+   "parent": "Pelvis",
+   "sprite": "Rig_ForestTuyul_Torso",
+   "localPosition": [
+    0.0,
+    0.42
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    0.6012
+   ],
+   "spriteScale": 1.0,
+   "order": 7
+  },
+  {
+   "name": "Head",
+   "parent": "Torso",
+   "sprite": "Rig_ForestTuyul_Head",
+   "localPosition": [
+    0.0,
+    1.2358
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    0.4964
+   ],
+   "spriteScale": 1.0,
+   "order": 9
+  },
+  {
+   "name": "UpperArmL",
+   "parent": "Torso",
+   "sprite": "Rig_ForestTuyul_UpperArmL",
+   "localPosition": [
+    -0.468,
+    1.1022
+   ],
+   "restAngle": -34.11,
+   "spriteOffset": [
+    0.2037,
+    -0.4742
+   ],
+   "spriteScale": 1.0,
+   "order": 10
+  },
+  {
+   "name": "LowerArmL",
+   "parent": "UpperArmL",
+   "sprite": "Rig_ForestTuyul_LowerArmL",
+   "localPosition": [
+    0.4614,
+    -1.0307
+   ],
+   "restAngle": 58.52,
+   "spriteOffset": [
+    -0.2701,
+    -0.4611
+   ],
+   "spriteScale": 1.0,
+   "order": 11
+  },
+  {
+   "name": "HandL",
+   "parent": "LowerArmL",
+   "sprite": "Rig_ForestTuyul_HandL",
+   "localPosition": [
+    -0.5933,
+    -1.011
+   ],
+   "restAngle": -24.41,
+   "spriteOffset": [
+    0.0,
+    -0.2196
+   ],
+   "spriteScale": 1.0,
+   "order": 12
+  },
+  {
+   "name": "ThighL",
+   "parent": "Pelvis",
+   "sprite": "Rig_ForestTuyul_ThighL",
+   "localPosition": [
+    -0.3504,
+    -0.42
+   ],
+   "restAngle": -3.0,
+   "spriteOffset": [
+    0.0234,
+    -0.4838
+   ],
+   "spriteScale": 1.0,
+   "order": 4
+  },
+  {
+   "name": "ShinFootL",
+   "parent": "ThighL",
+   "sprite": "Rig_ForestTuyul_ShinFootL",
+   "localPosition": [
+    0.0,
+    -1.0488
+   ],
+   "restAngle": 3.0,
+   "spriteOffset": [
+    -0.1091,
+    -0.5846
+   ],
+   "spriteScale": 1.0,
+   "order": 5
+  },
+  {
+   "name": "UpperArmR",
+   "parent": "Torso",
+   "sprite": "Rig_ForestTuyul_UpperArmR",
+   "localPosition": [
+    0.468,
+    1.1022
+   ],
+   "restAngle": 34.31,
+   "spriteOffset": [
+    -0.1988,
+    -0.4732
+   ],
+   "spriteScale": 1.0,
+   "order": 1
+  },
+  {
+   "name": "LowerArmR",
+   "parent": "UpperArmR",
+   "sprite": "Rig_ForestTuyul_LowerArmR",
+   "localPosition": [
+    -0.4645,
+    -1.0284
+   ],
+   "restAngle": -58.67,
+   "spriteOffset": [
+    0.2815,
+    -0.4641
+   ],
+   "spriteScale": 1.0,
+   "order": 2
+  },
+  {
+   "name": "HandR",
+   "parent": "LowerArmR",
+   "sprite": "Rig_ForestTuyul_HandR",
+   "localPosition": [
+    0.5942,
+    -1.0142
+   ],
+   "restAngle": 24.36,
+   "spriteOffset": [
+    0.0,
+    -0.2124
+   ],
+   "spriteScale": 1.0,
+   "order": 3
+  },
+  {
+   "name": "ThighR",
+   "parent": "Pelvis",
+   "sprite": "Rig_ForestTuyul_ThighR",
+   "localPosition": [
+    0.3504,
+    -0.42
+   ],
+   "restAngle": 3.0,
+   "spriteOffset": [
+    -0.0152,
+    -0.4788
+   ],
+   "spriteScale": 1.0,
+   "order": 4
+  },
+  {
+   "name": "ShinFootR",
+   "parent": "ThighR",
+   "sprite": "Rig_ForestTuyul_ShinFootR",
+   "localPosition": [
+    0.0,
+    -1.0488
+   ],
+   "restAngle": -3.0,
+   "spriteOffset": [
+    0.125,
+    -0.5846
+   ],
+   "spriteScale": 1.0,
+   "order": 5
+  },
+  {
+   "name": "Weapon",
+   "parent": "HandR",
+   "sprite": "Rig_ForestTuyul_Weapon",
+   "localPosition": [
+    0.0,
+    -0.2124
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.4,
+   "order": 13
+  }
+ ],
+ "blinkSprite": "Rig_ForestTuyul_HeadBlink",
+ "attackSprite": null,
+ "weaponHand": "R"
+}

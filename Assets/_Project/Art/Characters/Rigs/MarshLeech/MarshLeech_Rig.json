@@ -1,0 +1,139 @@
+{
+ "character": "MarshLeech",
+ "kind": "worm",
+ "targetHeight": 0.9,
+ "restHeight": 2.24,
+ "joints": [
+  {
+   "name": "Head",
+   "parent": "",
+   "sprite": "Rig_MarshLeech_Head",
+   "localPosition": [
+    -3.4211,
+    1.12
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.0,
+   "order": 20
+  },
+  {
+   "name": "Segment1",
+   "parent": "Head",
+   "sprite": "Rig_MarshLeech_Segment1",
+   "localPosition": [
+    0.9744,
+    -0.36
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.0,
+   "order": 19
+  },
+  {
+   "name": "Segment2",
+   "parent": "Segment1",
+   "sprite": "Rig_MarshLeech_Segment2",
+   "localPosition": [
+    0.9528,
+    0.165
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.0,
+   "order": 18
+  },
+  {
+   "name": "Segment3",
+   "parent": "Segment2",
+   "sprite": "Rig_MarshLeech_Segment3",
+   "localPosition": [
+    1.0176,
+    -0.02
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.0,
+   "order": 17
+  },
+  {
+   "name": "Segment4",
+   "parent": "Segment3",
+   "sprite": "Rig_MarshLeech_Segment4",
+   "localPosition": [
+    1.0344,
+    -0.065
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.0,
+   "order": 16
+  },
+  {
+   "name": "Segment5",
+   "parent": "Segment4",
+   "sprite": "Rig_MarshLeech_Segment5",
+   "localPosition": [
+    1.032,
+    -0.075
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.0,
+   "order": 15
+  },
+  {
+   "name": "Segment6",
+   "parent": "Segment5",
+   "sprite": "Rig_MarshLeech_Segment6",
+   "localPosition": [
+    1.0056,
+    -0.05
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.0,
+   "order": 14
+  },
+  {
+   "name": "Tail",
+   "parent": "Segment6",
+   "sprite": "Rig_MarshLeech_Tail",
+   "localPosition": [
+    0.9504,
+    -0.09
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.0,
+   "order": 13
+  }
+ ],
+ "blinkSprite": "Rig_MarshLeech_HeadBlink",
+ "attackSprite": "Rig_MarshLeech_MouthOpen",
+ "weaponHand": ""
+}

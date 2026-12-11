@@ -1,0 +1,219 @@
+{
+ "character": "LimestoneGolem",
+ "kind": "humanoid",
+ "targetHeight": 1.8,
+ "restHeight": 6.1874,
+ "joints": [
+  {
+   "name": "Pelvis",
+   "parent": "",
+   "sprite": "Rig_LimestoneGolem_Pelvis",
+   "localPosition": [
+    0.0007,
+    2.9302
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.0,
+   "order": 6
+  },
+  {
+   "name": "Torso",
+   "parent": "Pelvis",
+   "sprite": "Rig_LimestoneGolem_Torso",
+   "localPosition": [
+    0.0,
+    0.429
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    0.6444
+   ],
+   "spriteScale": 1.0,
+   "order": 7
+  },
+  {
+   "name": "Head",
+   "parent": "Torso",
+   "sprite": "Rig_LimestoneGolem_Head",
+   "localPosition": [
+    0.0,
+    1.3246
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    0.6086
+   ],
+   "spriteScale": 1.0,
+   "order": 9
+  },
+  {
+   "name": "UpperArmL",
+   "parent": "Torso",
+   "sprite": "Rig_LimestoneGolem_UpperArmL",
+   "localPosition": [
+    -0.6624,
+    1.1814
+   ],
+   "restAngle": 9.71,
+   "spriteOffset": [
+    -0.2011,
+    -0.6663
+   ],
+   "spriteScale": 1.0,
+   "order": 10
+  },
+  {
+   "name": "LowerArmL",
+   "parent": "UpperArmL",
+   "sprite": "Rig_LimestoneGolem_LowerArmL",
+   "localPosition": [
+    -0.5116,
+    -1.4278
+   ],
+   "restAngle": 20.92,
+   "spriteOffset": [
+    -0.3755,
+    -0.5107
+   ],
+   "spriteScale": 1.0,
+   "order": 11
+  },
+  {
+   "name": "HandL",
+   "parent": "LowerArmL",
+   "sprite": "Rig_LimestoneGolem_HandL",
+   "localPosition": [
+    -0.8025,
+    -1.0791
+   ],
+   "restAngle": -30.64,
+   "spriteOffset": [
+    0.0,
+    -0.252
+   ],
+   "spriteScale": 1.0,
+   "order": 12
+  },
+  {
+   "name": "ThighL",
+   "parent": "Pelvis",
+   "sprite": "Rig_LimestoneGolem_ThighL",
+   "localPosition": [
+    -0.4104,
+    -0.429
+   ],
+   "restAngle": -3.0,
+   "spriteOffset": [
+    0.0142,
+    -0.6392
+   ],
+   "spriteScale": 1.0,
+   "order": 4
+  },
+  {
+   "name": "ShinFootL",
+   "parent": "ThighL",
+   "sprite": "Rig_LimestoneGolem_ShinFootL",
+   "localPosition": [
+    0.0,
+    -1.3892
+   ],
+   "restAngle": 3.0,
+   "spriteOffset": [
+    0.0226,
+    -0.4638
+   ],
+   "spriteScale": 1.0,
+   "order": 5
+  },
+  {
+   "name": "UpperArmR",
+   "parent": "Torso",
+   "sprite": "Rig_LimestoneGolem_UpperArmR",
+   "localPosition": [
+    0.6624,
+    1.1814
+   ],
+   "restAngle": -14.45,
+   "spriteOffset": [
+    0.276,
+    -0.6524
+   ],
+   "spriteScale": 1.0,
+   "order": 1
+  },
+  {
+   "name": "LowerArmR",
+   "parent": "UpperArmR",
+   "sprite": "Rig_LimestoneGolem_LowerArmR",
+   "localPosition": [
+    0.6259,
+    -1.3765
+   ],
+   "restAngle": -16.26,
+   "spriteOffset": [
+    0.3826,
+    -0.5097
+   ],
+   "spriteScale": 1.0,
+   "order": 2
+  },
+  {
+   "name": "HandR",
+   "parent": "LowerArmR",
+   "sprite": "Rig_LimestoneGolem_HandR",
+   "localPosition": [
+    0.8007,
+    -1.0737
+   ],
+   "restAngle": 30.72,
+   "spriteOffset": [
+    0.0,
+    -0.2538
+   ],
+   "spriteScale": 1.0,
+   "order": 3
+  },
+  {
+   "name": "ThighR",
+   "parent": "Pelvis",
+   "sprite": "Rig_LimestoneGolem_ThighR",
+   "localPosition": [
+    0.4104,
+    -0.429
+   ],
+   "restAngle": 3.0,
+   "spriteOffset": [
+    -0.0114,
+    -0.6602
+   ],
+   "spriteScale": 1.0,
+   "order": 4
+  },
+  {
+   "name": "ShinFootR",
+   "parent": "ThighR",
+   "sprite": "Rig_LimestoneGolem_ShinFootR",
+   "localPosition": [
+    -0.0,
+    -1.4352
+   ],
+   "restAngle": -3.0,
+   "spriteOffset": [
+    -0.0046,
+    -0.468
+   ],
+   "spriteScale": 1.0,
+   "order": 5
+  }
+ ],
+ "blinkSprite": "Rig_LimestoneGolem_HeadBlink",
+ "attackSprite": null,
+ "weaponHand": ""
+}

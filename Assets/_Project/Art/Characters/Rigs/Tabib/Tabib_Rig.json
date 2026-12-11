@@ -1,0 +1,235 @@
+{
+ "character": "Tabib",
+ "kind": "humanoid",
+ "targetHeight": 1.62,
+ "restHeight": 6.6459,
+ "joints": [
+  {
+   "name": "Pelvis",
+   "parent": "",
+   "sprite": "Rig_Tabib_Pelvis",
+   "localPosition": [
+    0.0196,
+    3.3371
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 1.0,
+   "order": 6
+  },
+  {
+   "name": "Torso",
+   "parent": "Pelvis",
+   "sprite": "Rig_Tabib_Torso",
+   "localPosition": [
+    0.0,
+    0.483
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    0.6228
+   ],
+   "spriteScale": 1.0,
+   "order": 7
+  },
+  {
+   "name": "Head",
+   "parent": "Torso",
+   "sprite": "Rig_Tabib_Head",
+   "localPosition": [
+    0.0,
+    1.2802
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    0.6256
+   ],
+   "spriteScale": 1.0,
+   "order": 9
+  },
+  {
+   "name": "UpperArmL",
+   "parent": "Torso",
+   "sprite": "Rig_Tabib_UpperArmL",
+   "localPosition": [
+    -0.5616,
+    1.1418
+   ],
+   "restAngle": -37.51,
+   "spriteOffset": [
+    0.359,
+    -0.5833
+   ],
+   "spriteScale": 1.0,
+   "order": 10
+  },
+  {
+   "name": "LowerArmL",
+   "parent": "UpperArmL",
+   "sprite": "Rig_Tabib_LowerArmL",
+   "localPosition": [
+    0.6474,
+    -1.2431
+   ],
+   "restAngle": -93.62,
+   "spriteOffset": [
+    0.4857,
+    0.3392
+   ],
+   "spriteScale": 1.0,
+   "order": 11
+  },
+  {
+   "name": "HandL",
+   "parent": "LowerArmL",
+   "sprite": "Rig_Tabib_HandL",
+   "localPosition": [
+    1.0511,
+    0.7394
+   ],
+   "restAngle": 131.12,
+   "spriteOffset": [
+    0.0,
+    -0.1584
+   ],
+   "spriteScale": 1.0,
+   "order": 12
+  },
+  {
+   "name": "ThighL",
+   "parent": "Pelvis",
+   "sprite": "Rig_Tabib_ThighL",
+   "localPosition": [
+    -0.3456,
+    -0.483
+   ],
+   "restAngle": -3.0,
+   "spriteOffset": [
+    0.0135,
+    -0.6308
+   ],
+   "spriteScale": 1.0,
+   "order": 4
+  },
+  {
+   "name": "ShinFootL",
+   "parent": "ThighL",
+   "sprite": "Rig_Tabib_ShinFootL",
+   "localPosition": [
+    -0.0,
+    -1.3708
+   ],
+   "restAngle": 3.0,
+   "spriteOffset": [
+    -0.1001,
+    -0.651
+   ],
+   "spriteScale": 1.0,
+   "order": 5
+  },
+  {
+   "name": "UpperArmR",
+   "parent": "Torso",
+   "sprite": "Rig_Tabib_UpperArmR",
+   "localPosition": [
+    0.5616,
+    1.1418
+   ],
+   "restAngle": 37.41,
+   "spriteOffset": [
+    -0.3469,
+    -0.5839
+   ],
+   "spriteScale": 1.0,
+   "order": 1
+  },
+  {
+   "name": "LowerArmR",
+   "parent": "UpperArmR",
+   "sprite": "Rig_Tabib_LowerArmR",
+   "localPosition": [
+    -0.6472,
+    -1.2478
+   ],
+   "restAngle": -91.82,
+   "spriteOffset": [
+    0.5058,
+    -0.2776
+   ],
+   "spriteScale": 1.0,
+   "order": 2
+  },
+  {
+   "name": "HandR",
+   "parent": "LowerArmR",
+   "sprite": "Rig_Tabib_HandR",
+   "localPosition": [
+    1.0895,
+    -0.6187
+   ],
+   "restAngle": 54.41,
+   "spriteOffset": [
+    0.0,
+    -0.1674
+   ],
+   "spriteScale": 1.0,
+   "order": 3
+  },
+  {
+   "name": "ThighR",
+   "parent": "Pelvis",
+   "sprite": "Rig_Tabib_ThighR",
+   "localPosition": [
+    0.3456,
+    -0.483
+   ],
+   "restAngle": 3.0,
+   "spriteOffset": [
+    0.0014,
+    -0.6308
+   ],
+   "spriteScale": 1.0,
+   "order": 4
+  },
+  {
+   "name": "ShinFootR",
+   "parent": "ThighR",
+   "sprite": "Rig_Tabib_ShinFootR",
+   "localPosition": [
+    0.0,
+    -1.3708
+   ],
+   "restAngle": -3.0,
+   "spriteOffset": [
+    0.1164,
+    -0.6602
+   ],
+   "spriteScale": 1.0,
+   "order": 5
+  },
+  {
+   "name": "Weapon",
+   "parent": "HandR",
+   "sprite": "Rig_Tabib_Weapon",
+   "localPosition": [
+    0.0,
+    -0.1674
+   ],
+   "restAngle": 0.0,
+   "spriteOffset": [
+    0.0,
+    -0.0
+   ],
+   "spriteScale": 0.8,
+   "order": 13
+  }
+ ],
+ "blinkSprite": "Rig_Tabib_HeadBlink",
+ "attackSprite": null,
+ "weaponHand": "R"
+}

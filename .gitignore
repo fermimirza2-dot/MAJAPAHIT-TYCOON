@@ -1,0 +1,28 @@
+# Unity (when this folder sits inside a full Unity project)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.apk
+*.aab
+*.unitypackage
+# Python / tools
+__pycache__/
+*.pyc
+# OS
+.DS_Store
+Thumbs.db
+# Secrets (never commit)
+*.keystore
+*.jks
+google-services.json
